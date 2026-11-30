@@ -12,6 +12,8 @@ use Spryker\Client\ProductReview\Plugin\Elasticsearch\QueryExpander\RatingAggreg
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
 /**
+ * @deprecated Use {@link \Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\RatingAggregationResultFormatterPlugin} instead.
+ *
  * @method \Spryker\Client\ProductReview\ProductReviewFactory getFactory()
  */
 class RatingAggregationResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin

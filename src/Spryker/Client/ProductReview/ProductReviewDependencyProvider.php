@@ -15,9 +15,9 @@ use Spryker\Client\ProductReview\Dependency\Client\ProductReviewToZedRequestBrid
 use Spryker\Client\ProductReview\Plugin\Elasticsearch\QueryExpander\PaginatedProductReviewsQueryExpanderPlugin;
 use Spryker\Client\ProductReview\Plugin\Elasticsearch\QueryExpander\RatingAggregationQueryExpanderPlugin;
 use Spryker\Client\ProductReview\Plugin\Elasticsearch\QueryExpander\SortByCreatedAtQueryExpanderPlugin;
-use Spryker\Client\ProductReview\Plugin\Elasticsearch\ResultFormatter\PaginatedProductReviewsResultFormatterPlugin;
-use Spryker\Client\ProductReview\Plugin\Elasticsearch\ResultFormatter\ProductReviewsResultFormatterPlugin;
-use Spryker\Client\ProductReview\Plugin\Elasticsearch\ResultFormatter\RatingAggregationResultFormatterPlugin;
+use Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\PaginatedProductReviewsResultFormatterPlugin;
+use Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\ProductReviewsResultFormatterPlugin;
+use Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\RatingAggregationResultFormatterPlugin;
 use Spryker\Client\Search\Plugin\Config\PaginationConfigBuilder;
 
 /**
@@ -198,9 +198,7 @@ class ProductReviewDependencyProvider extends AbstractDependencyProvider
     }
 
     /**
-     * @phpstan-return array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
-     *
-     * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface>
+     * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
     public function getProductReviewsSearchResultFormatterPlugins()
     {

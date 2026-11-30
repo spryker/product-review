@@ -12,6 +12,8 @@ use Generated\Shared\Transfer\PaginationSearchResultTransfer;
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
 /**
+ * @deprecated Use {@link \Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\PaginatedProductReviewsResultFormatterPlugin} instead.
+ *
  * @method \Spryker\Client\ProductReview\ProductReviewFactory getFactory()
  */
 class PaginatedProductReviewsResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin

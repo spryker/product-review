@@ -12,6 +12,9 @@ use Generated\Shared\Search\ProductReviewIndexMap;
 use Generated\Shared\Transfer\ProductReviewTransfer;
 use Spryker\Client\Search\Plugin\Elasticsearch\ResultFormatter\AbstractElasticsearchResultFormatterPlugin;
 
+/**
+ * @deprecated Use {@link \Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\ProductReviewsResultFormatterPlugin} instead.
+ */
 class ProductReviewsResultFormatterPlugin extends AbstractElasticsearchResultFormatterPlugin
 {
     /**

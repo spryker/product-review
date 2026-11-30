@@ -14,11 +14,15 @@ use Spryker\Client\ProductReview\Calculator\ProductReviewSummaryCalculator;
 use Spryker\Client\ProductReview\Calculator\ProductReviewSummaryCalculatorInterface;
 use Spryker\Client\ProductReview\Pagination\PaginationExpander;
 use Spryker\Client\ProductReview\Pagination\PaginationExpanderInterface;
+use Spryker\Client\ProductReview\Pagination\ProductReviewPaginationConfigReader;
+use Spryker\Client\ProductReview\Pagination\ProductReviewPaginationConfigReaderInterface;
 use Spryker\Client\ProductReview\Plugin\Elasticsearch\Query\BulkProductReviewsQueryPlugin;
 use Spryker\Client\ProductReview\Plugin\Elasticsearch\Query\ProductReviewsQueryPlugin;
 use Spryker\Client\ProductReview\ProductViewExpander\ProductViewExpander;
 use Spryker\Client\ProductReview\ProductViewExpander\ProductViewExpanderInterface;
 use Spryker\Client\ProductReview\ResultFormatter\ProductRatingAggreagationResultFormatter;
+use Spryker\Client\ProductReview\ResultFormatter\ProductReviewSearchResultFormatter;
+use Spryker\Client\ProductReview\ResultFormatter\ProductReviewSearchResultFormatterInterface;
 use Spryker\Client\ProductReview\ResultFormatter\ResultFormatterInterface;
 use Spryker\Client\ProductReview\Search\ProductReviewSearchReader;
 use Spryker\Client\ProductReview\Search\ProductReviewSearchReaderInterface;
@@ -231,5 +235,15 @@ class ProductReviewFactory extends AbstractFactory
     public function createProductRatingAggreagationResultFormatter(): ResultFormatterInterface
     {
         return new ProductRatingAggreagationResultFormatter();
+    }
+
+    public function createProductReviewSearchResultFormatter(): ProductReviewSearchResultFormatterInterface
+    {
+        return new ProductReviewSearchResultFormatter($this->createProductReviewPaginationConfigReader());
+    }
+
+    public function createProductReviewPaginationConfigReader(): ProductReviewPaginationConfigReaderInterface
+    {
+        return new ProductReviewPaginationConfigReader($this->getConfig()->getPaginationConfig());
     }
 }

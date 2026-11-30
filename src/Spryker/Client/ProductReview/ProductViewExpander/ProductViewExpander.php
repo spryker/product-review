@@ -17,7 +17,7 @@ use Spryker\Client\ProductReview\Search\ProductReviewSearchReaderInterface;
 class ProductViewExpander implements ProductViewExpanderInterface
 {
     /**
-     * @see \Spryker\Client\ProductReview\Plugin\Elasticsearch\ResultFormatter\RatingAggregationResultFormatterPlugin::NAME
+     * @see \Spryker\Client\ProductReview\Plugin\SearchElasticsearch\ResultFormatter\RatingAggregationResultFormatterPlugin::NAME
      *
      * @var string
      */
